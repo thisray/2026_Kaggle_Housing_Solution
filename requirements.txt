@@ -1,0 +1,16 @@
+# Install torch first from the CUDA 12.6 index (see README.md).
+torch==2.14.1+cu126
+numpy==2.5.3
+pandas==3.0.6
+scipy==1.18.1
+scikit-learn==1.9.1
+joblib==1.6.0
+lightgbm==4.7.0
+tabpfn==9.0.0
+einops==0.8.2
+pyarrow==24.0.0
+fasttext-wheel==0.9.2
+structured-data-models @ git+https://github.com/NVIDIA/structured-data-models.git@391961ae82b4bf54af1aca31e9fc0a0c678117ce
+huggingface-hub==1.33.0
+safetensors==0.8.0
+typing-extensions==4.16.0

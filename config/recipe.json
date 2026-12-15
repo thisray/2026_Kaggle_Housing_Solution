@@ -1,0 +1,68 @@
+{
+  "data_sha256": {
+    "sample_submission.csv": "60bb82ccee8be800cf37d705159fd84e20431ee3fcf6b814376945cc11f951c4",
+    "test.csv": "1f56c675fb742db79f8bad1ca859c8b4db118b3976717c72b1c41a34834740ea",
+    "train.csv": "3a74b5fc7edb44e2e060ae0a300af538161494cd337330c65a7f95d680fc5cb2"
+  },
+  "tabpfn": {
+    "checkpoint_sha256": "ece4d67eadfea42eb0e610df5189bea60cb7f31073d81e9c7a019b76eacf0be3",
+    "members": {
+      "raw2026": {
+        "seed": 2026,
+        "estimators": 16,
+        "features": "raw"
+      },
+      "raw2027": {
+        "seed": 2027,
+        "estimators": 8,
+        "features": "raw"
+      },
+      "raw2028": {
+        "seed": 2028,
+        "estimators": 8,
+        "features": "raw"
+      },
+      "tecf2026": {
+        "seed": 2026,
+        "estimators": 4,
+        "features": "tecf"
+      },
+      "ctx2026": {
+        "seed": 2026,
+        "estimators": 8,
+        "features": "ctx_ratios"
+      },
+      "ctx2027": {
+        "seed": 2027,
+        "estimators": 8,
+        "features": "ctx_ratios"
+      },
+      "ctx2028": {
+        "seed": 2028,
+        "estimators": 8,
+        "features": "ctx_ratios"
+      }
+    }
+  },
+  "kumo": {
+    "checkpoint_sha256": "745e0e5d97e4256d8a24cb61c2eecbd1128da6c83938c196b7589ea6f62e7421",
+    "source_files": {
+      "sdm/models/base.py": "ff4ea4822b79cd4f3b24f3c99d318a8198085c655ce03b8212095d4167ea1d5f",
+      "sdm/models/kumo/tabular/model.py": "1bdc0ebb4ed74d4025cd64412d6235bde236fb9e49e890e5fa8830c0a9b0e281",
+      "sdm/models/kumo/tabular/recipe.py": "ffe99ae9e7bc884efd0b2dea96a365c59ad9eb6d023e9fa941aad2aebbb81046",
+      "sdm/processing/categorical/align.py": "93ed278d1083e6f2f23dd5a8d12a9d6b9fbcaaa5c51dee4dfc62b16b40058c7f"
+    }
+  },
+  "tarte": {
+    "fasttext_sha256": "14c7167b130056944cbdc37b7451f055867fe9a4e3fed3bbc1ecc0e74f6763ca",
+    "architecture": {
+      "dim_input": 300,
+      "dim_transformer": 768,
+      "dim_feedforward": 2048,
+      "num_heads": 24,
+      "num_layers_transformer": 3,
+      "dropout": 0.1,
+      "dim_projection": 768
+    }
+  }
+}

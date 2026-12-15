@@ -1,0 +1,5 @@
+data/
+assets/
+runtime/
+__pycache__/
+*.pyc
